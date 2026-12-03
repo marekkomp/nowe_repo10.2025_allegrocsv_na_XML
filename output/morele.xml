@@ -278,7 +278,7 @@
       <a name="Typ matrycy">IPS</a>
       <a name="Powłoka matrycy">matowa</a>
       <a name="Złącza">HDMI|USB 3.1 typ A|USB 3.1 typ C|RJ-45|Thunderbolt|minijack 3,5 mm (audio)|slot na kartę SIM</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 10 Professional</a>
       <a name="Układ klawiatury">US international (qwerty)</a>
       <a name="Stan">Poleasingowy</a>
@@ -11009,7 +11009,7 @@
       <a name="Pamięć karty graficznej">Współdzielona z RAM</a>
     </attrs>
   </o>
-  <o id="17358336879" url="https://allegro.pl/oferta/17358336879" price="1839.00" avail="1" stock="10" basket="1">
+  <o id="17358336879" url="https://allegro.pl/oferta/17358336879" price="1839.00" avail="1" stock="9" basket="1">
     <cat>Laptopy poleasingowe</cat>
     <name>Laptop Dell Latitude 5520 FHD i5-1135G7 16GB 480GB SSD M.2 Windows 11</name>
     <desc><![CDATA[<h1>Laptop Dell Latitude 5520</h1> <h2>Stan przedmiotu</h2><p><b>Sprzęt w bardzo dobrym stanie</b> technicznym. Został dokładnie przetestowany, skonfigurowany i przygotowany do pracy.</p><p><b>✔️ Stan ekranu: </b>Bez wad</p><p><b>✔️ Stan obudowy:</b> Normalne, delikatne ślady użytkowania</p> <p></p>
@@ -39234,7 +39234,7 @@
       <a name="Gwarancja">12</a>
     </attrs>
   </o>
-  <o id="18589762579" url="https://allegro.pl/oferta/18589762579" price="1249.00" avail="1" stock="475" basket="1">
+  <o id="18589762579" url="https://allegro.pl/oferta/18589762579" price="1249.00" avail="1" stock="474" basket="1">
     <cat>Laptopy poleasingowe</cat>
     <name>Laptop HP EliteBook 840 G6 FHD i5 8gen. 16GB DDR4 500GB SSD M.2 Windows 11</name>
     <desc><![CDATA[<h1>Laptop HP EliteBook 840 G6</h1><p>HP EliteBook 840 G6 to solidny, elegancki laptop do codziennej pracy, nauki, internetu i multimediów. Ma aluminiową obudowę, smukłą konstrukcję i waży od około 1,48 kg, więc dobrze sprawdzi się także poza domem lub biurem.</p> <p></p>
@@ -40052,7 +40052,7 @@
       <a name="Typ matrycy">IPS</a>
       <a name="Powłoka matrycy">matowa</a>
       <a name="Złącza">HDMI|USB 3.2 typ A Gen 1|RJ-45|Thunderbolt|minijack 3,5 mm (audio)|slot na kartę SIM</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">QWERTY - naklejki</a>
       <a name="Stan">Poleasingowy</a>
@@ -63424,7 +63424,7 @@
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
       <a name="Złącza">HDMI|USB 3.0 typ A|USB 3.0 typ C|RJ-45|Thunderbolt|minijack 3,5 mm (audio)</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">NORDIC (qwerty)</a>
       <a name="Stan">Poleasingowy</a>
@@ -63482,7 +63482,7 @@
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
       <a name="Złącza">HDMI|USB 3.0 typ A|USB 3.0 typ C|RJ-45|Thunderbolt|minijack 3,5 mm (audio)</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">NORDIC (qwerty)</a>
       <a name="Stan">Poleasingowy</a>
@@ -63540,7 +63540,7 @@
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
       <a name="Złącza">HDMI|USB 3.0 typ A|USB 3.0 typ C|RJ-45|Thunderbolt|minijack 3,5 mm (audio)</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">NORDIC (qwerty)</a>
       <a name="Stan">Poleasingowy</a>
@@ -63598,7 +63598,7 @@
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
       <a name="Złącza">HDMI|USB 3.0 typ A|USB 3.0 typ C|RJ-45|Thunderbolt|minijack 3,5 mm (audio)</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">NORDIC (qwerty)</a>
       <a name="Stan">Poleasingowy</a>
@@ -63656,7 +63656,7 @@
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
       <a name="Złącza">HDMI|USB 3.0 typ A|USB 3.0 typ C|RJ-45|Thunderbolt|minijack 3,5 mm (audio)</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">PL (qwerty)</a>
       <a name="Stan">Poleasingowy</a>
@@ -63714,7 +63714,7 @@
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
       <a name="Złącza">HDMI|USB 3.0 typ A|USB 3.0 typ C|RJ-45|Thunderbolt|minijack 3,5 mm (audio)</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">PL (qwerty)</a>
       <a name="Stan">Poleasingowy</a>
@@ -71055,7 +71055,7 @@
       <a name="Ekran dotykowy">Nie</a>
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">QWERTY - naklejki</a>
       <a name="Stan">Poleasingowy</a>
@@ -71113,7 +71113,7 @@
       <a name="Ekran dotykowy">Nie</a>
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">QWERTY - naklejki</a>
       <a name="Stan">Poleasingowy</a>
@@ -71170,7 +71170,7 @@
       <a name="Ekran dotykowy">Nie</a>
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">QWERTY - naklejki</a>
       <a name="Stan">Poleasingowy</a>
@@ -71228,7 +71228,7 @@
       <a name="Ekran dotykowy">Nie</a>
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">QWERTY - naklejki</a>
       <a name="Stan">Poleasingowy</a>
@@ -71286,7 +71286,7 @@
       <a name="Ekran dotykowy">Nie</a>
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">QWERTY - naklejki</a>
       <a name="Stan">Poleasingowy</a>
@@ -71344,7 +71344,7 @@
       <a name="Ekran dotykowy">Nie</a>
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">QWERTY - naklejki</a>
       <a name="Stan">Poleasingowy</a>
@@ -71402,7 +71402,7 @@
       <a name="Ekran dotykowy">Nie</a>
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">QWERTY - naklejki</a>
       <a name="Stan">Poleasingowy</a>
@@ -71460,7 +71460,7 @@
       <a name="Ekran dotykowy">Nie</a>
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">QWERTY - naklejki</a>
       <a name="Stan">Poleasingowy</a>
@@ -71518,7 +71518,7 @@
       <a name="Ekran dotykowy">Nie</a>
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">QWERTY - naklejki</a>
       <a name="Stan">Poleasingowy</a>
@@ -71576,7 +71576,7 @@
       <a name="Ekran dotykowy">Nie</a>
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">QWERTY - naklejki</a>
       <a name="Stan">Poleasingowy</a>
@@ -71634,7 +71634,7 @@
       <a name="Ekran dotykowy">Nie</a>
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">QWERTY - naklejki</a>
       <a name="Stan">Poleasingowy</a>
@@ -71692,7 +71692,7 @@
       <a name="Ekran dotykowy">Nie</a>
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">QWERTY - naklejki</a>
       <a name="Stan">Poleasingowy</a>
@@ -71750,7 +71750,7 @@
       <a name="Ekran dotykowy">Nie</a>
       <a name="Rozdzielczość">1920 x 1080</a>
       <a name="Powłoka matrycy">matowa</a>
-      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps|modem 4G (LTE)</a>
+      <a name="Komunikacja">Wi-Fi|Bluetooth|LAN 10/100/1000 Mbps</a>
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">QWERTY - naklejki</a>
       <a name="Stan">Poleasingowy</a>
@@ -97424,7 +97424,7 @@
       <a name="Gwarancja">12</a>
     </attrs>
   </o>
-  <o id="14889916095" url="https://allegro.pl/oferta/14889916095" price="55.00" avail="1" stock="200" basket="1">
+  <o id="14889916095" url="https://allegro.pl/oferta/14889916095" price="55.00" avail="1" stock="199" basket="1">
     <cat>Zasilanie aparatów</cat>
     <name>Oryginalny Zasilacz Ładowarka do laptopa LENOVO 135W 20V 6.75A wtyk SlimTIP</name>
     <desc><![CDATA[<h1>Zasilacz Lenovo 20V 6.75A 135W</h1> <p></p>
@@ -98970,7 +98970,7 @@
       <a name="Gwarancja">12</a>
     </attrs>
   </o>
-  <o id="16260459267" url="https://allegro.pl/oferta/16260459267" price="79.00" avail="1" stock="30" basket="1">
+  <o id="16260459267" url="https://allegro.pl/oferta/16260459267" price="79.00" avail="1" stock="29" basket="1">
     <cat>Części do laptopów</cat>
     <name>Zasilacz USB-C A96 96W 20.2V 4.8A | Apple Macbook A2141 A1990</name>
     <desc><![CDATA[<h1>Zasilacz USB-C A96 96W | Apple Macbook A1990 A2141</h1> <p></p>
@@ -101021,7 +101021,7 @@
       <a name="Gwarancja">12</a>
     </attrs>
   </o>
-  <o id="17478071287" url="https://allegro.pl/oferta/17478071287" price="85.00" avail="1" stock="16" basket="1">
+  <o id="17478071287" url="https://allegro.pl/oferta/17478071287" price="85.00" avail="1" stock="14" basket="1">
     <cat>Części do laptopów</cat>
     <name>Oryginalny Zasilacz Lenovo USB-C | Ładowarka do laptopa | 65W | NOWY</name>
     <desc><![CDATA[<h1>Nowy zasilacz Lenovo z wtykiem USB-C o mocy 65W</h1> <p></p>
@@ -101805,7 +101805,7 @@
       <a name="Gwarancja">12</a>
     </attrs>
   </o>
-  <o id="17718103385" url="https://allegro.pl/oferta/17718103385" price="199.00" avail="1" stock="9" basket="1">
+  <o id="17718103385" url="https://allegro.pl/oferta/17718103385" price="199.00" avail="1" stock="8" basket="1">
     <cat>Części do laptopów</cat>
     <name>Matryca 13,3" | FHD IPS | 30pin | Lenovo X390 X395 HP 830 G5 G6</name>
     <desc><![CDATA[<h1>MATRYCA LCD AUO 13,3" FHD IPS MATOWA B133HAN06.6</h1><p>Potrzebujesz wymienić uszkodzony ekran w laptopie? Oferujemy matrycę AU Optronics B133HAN06.6 – wysokiej jakości panel LCD o przekątnej 13,3 cala i rozdzielczości Full HD.</p><p>Matryca zapewnia wyraźny, szczegółowy obraz, szerokie kąty widzenia oraz matową powierzchnię ograniczającą refleksy świetlne. Doskonale sprawdzi się jako zamiennik pękniętego, uszkodzonego lub niesprawnego wyświetlacza.</p> <p></p>
@@ -102155,7 +102155,7 @@
       <a name="Gwarancja">6</a>
     </attrs>
   </o>
-  <o id="18031607890" url="https://allegro.pl/oferta/18031607890" price="295.00" avail="1" stock="23" basket="1">
+  <o id="18031607890" url="https://allegro.pl/oferta/18031607890" price="295.00" avail="1" stock="20" basket="1">
     <cat>Części do laptopów</cat>
     <name>Nowy Palmrest + Klawiatura do HP EliteBook 840 G7 G8</name>
     <desc><![CDATA[<h1>Palmrest Klawiatura Podświetlana do HP EliteBook 840 845 G7 G8</h1> <p></p>
@@ -114366,7 +114366,7 @@
       <a name="Gwarancja">12</a>
     </attrs>
   </o>
-  <o id="13564763067" url="https://allegro.pl/oferta/13564763067" price="16.00" avail="1" stock="2942" basket="1">
+  <o id="13564763067" url="https://allegro.pl/oferta/13564763067" price="16.00" avail="1" stock="2941" basket="1">
     <cat>Części do laptopów</cat>
     <name>CYRYLICA Ukraińska QWERTY naklejki na klawiaturę</name>
     <desc><![CDATA[<p><b>CYRYLICA UKRAIŃSKA + QWERTY naklejki na klawiaturę 13x13 mm</b></p><ul><li>Naklejka na klawiaturę wykonana jest z wysokiej jakości folii samoprzylepnej.</li><li>Łatwe w nakładaniu</li><li>Rozmiar naklejki to 13 na 13 mm</li><li>Kilka kolorów do wyboru</li></ul><p><b>Numer koloru należy podać w wiadomości dla sprzedającego*</b></p><p>*W przypadku braku podania koloru, wysyłamy kolor biały</p> <p><b>1. Białe</b></p>
@@ -115541,7 +115541,7 @@
       <a name="Pamięć karty graficznej">Współdzielona z RAM</a>
     </attrs>
   </o>
-  <o id="19088907004" url="https://allegro.pl/oferta/19088907004" price="1199.00" avail="1" stock="46" basket="1">
+  <o id="19088907004" url="https://allegro.pl/oferta/19088907004" price="1199.00" avail="1" stock="45" basket="1">
     <cat>Laptopy poleasingowe</cat>
     <name>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 8GB 256GB SSD 15,6" FHD [A-]</name>
     <desc><![CDATA[<h1>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 8GB 256GB SSD 15,6" FHD [A-]</h1> <p></p>
@@ -117152,7 +117152,7 @@
       <a name="Dysk SSD">2000 GB</a>
     </attrs>
   </o>
-  <o id="19112935064" url="https://allegro.pl/oferta/19112935064" price="1399.00" avail="1" stock="46" basket="1">
+  <o id="19112935064" url="https://allegro.pl/oferta/19112935064" price="1399.00" avail="1" stock="45" basket="1">
     <cat>Laptopy poleasingowe</cat>
     <name>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 8GB 480GB SSD 15,6" FHD [A-]</name>
     <desc><![CDATA[<h1>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 8GB 480GB SSD 15,6" FHD [A-]</h1> <p></p>
@@ -117218,7 +117218,7 @@
       <a name="Dysk SSD">480 GB</a>
     </attrs>
   </o>
-  <o id="19112956347" url="https://allegro.pl/oferta/19112956347" price="1749.00" avail="1" stock="46" basket="1">
+  <o id="19112956347" url="https://allegro.pl/oferta/19112956347" price="1749.00" avail="1" stock="45" basket="1">
     <cat>Laptopy poleasingowe</cat>
     <name>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 8GB 960GB SSD 15,6" FHD [A-]</name>
     <desc><![CDATA[<h1>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 8GB 960GB SSD 15,6" FHD [A-]</h1> <p></p>
@@ -117284,7 +117284,7 @@
       <a name="Dysk SSD">960 GB</a>
     </attrs>
   </o>
-  <o id="19113001201" url="https://allegro.pl/oferta/19113001201" price="1399.00" avail="1" stock="46" basket="1">
+  <o id="19113001201" url="https://allegro.pl/oferta/19113001201" price="1399.00" avail="1" stock="45" basket="1">
     <cat>Laptopy poleasingowe</cat>
     <name>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 16GB 256GB SSD 15,6" FHD [A-]</name>
     <desc><![CDATA[<h1>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 16GB 256GB SSD 15,6" FHD [A-]</h1> <p></p>
@@ -117350,7 +117350,7 @@
       <a name="Dysk SSD">256 GB</a>
     </attrs>
   </o>
-  <o id="19113006208" url="https://allegro.pl/oferta/19113006208" price="1949.00" avail="1" stock="46" basket="1">
+  <o id="19113006208" url="https://allegro.pl/oferta/19113006208" price="1949.00" avail="1" stock="45" basket="1">
     <cat>Laptopy poleasingowe</cat>
     <name>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 16GB 960GB SSD 15,6" FHD [A-]</name>
     <desc><![CDATA[<h1>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 16GB 960GB SSD 15,6" FHD [A-]</h1> <p></p>
@@ -117416,7 +117416,7 @@
       <a name="Dysk SSD">960 GB</a>
     </attrs>
   </o>
-  <o id="19113011110" url="https://allegro.pl/oferta/19113011110" price="1749.00" avail="1" stock="46" basket="1">
+  <o id="19113011110" url="https://allegro.pl/oferta/19113011110" price="1749.00" avail="1" stock="45" basket="1">
     <cat>Laptopy poleasingowe</cat>
     <name>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 32GB 256GB SSD 15,6" FHD [A-]</name>
     <desc><![CDATA[<h1>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 32GB 256GB SSD 15,6" FHD [A-]</h1> <p></p>
@@ -117482,7 +117482,7 @@
       <a name="Dysk SSD">256 GB</a>
     </attrs>
   </o>
-  <o id="19113015715" url="https://allegro.pl/oferta/19113015715" price="1949.00" avail="1" stock="46" basket="1">
+  <o id="19113015715" url="https://allegro.pl/oferta/19113015715" price="1949.00" avail="1" stock="45" basket="1">
     <cat>Laptopy poleasingowe</cat>
     <name>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 32GB 480GB SSD 15,6" FHD [A-]</name>
     <desc><![CDATA[<h1>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 32GB 480GB SSD 15,6" FHD [A-]</h1> <p></p>
@@ -117548,7 +117548,7 @@
       <a name="Dysk SSD">480 GB</a>
     </attrs>
   </o>
-  <o id="19113020718" url="https://allegro.pl/oferta/19113020718" price="2599.00" avail="1" stock="46" basket="1">
+  <o id="19113020718" url="https://allegro.pl/oferta/19113020718" price="2599.00" avail="1" stock="45" basket="1">
     <cat>Laptopy poleasingowe</cat>
     <name>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 32GB 2TB SSD 15,6" FHD [A-]</name>
     <desc><![CDATA[<h1>Laptop LENOVO ThinkPad E15 Gen 2 i5-1135G7 32GB 2TB SSD 15,6" FHD [A-]</h1> <p></p>
@@ -121680,6 +121680,199 @@
       <a name="System operacyjny">Windows 11 Professional</a>
       <a name="Układ klawiatury">PL (qwerty)</a>
       <a name="Stan">Odnowiony przez sprzedawcę</a>
+      <a name="Gwarancja">12</a>
+      <a name="Dysk SSD">256 GB</a>
+    </attrs>
+  </o>
+  <o id="19184119179" url="https://allegro.pl/oferta/19184119179" price="799.00" avail="1" stock="193" basket="1">
+    <cat>Laptopy poleasingowe</cat>
+    <name>Laptop HP EliteBook 840 G6 i5-8365U 8GB 256GB SSD 14" FHD Win11 Pro [A-]</name>
+    <desc><![CDATA[<h1>Laptop HP EliteBook 840 G6 i5-8365U 8GB 256GB SSD 14" FHD Win11 Pro [A-]</h1> <p></p>
+<p><b>HP EliteBook 840 G6</b> to biznesowy laptop w aluminiowej obudowie o grubości 1,79 cm, z 14-calowym ekranem Full HD. Zyskujesz <b>czterordzeniowy procesor Intel Core i5</b> do pracy na wielu oknach naraz, <b>pełnowymiarowe HDMI</b> bez przejściówek oraz <b>głośniki Bang & Olufsen</b> (duńska marka sprzętu audio klasy premium) do wideorozmów i filmów.</p><p>✔️ <b>Procesor:</b> i5 - 8365U, 6MB Cache, 8 gen.</p><p>✔️ <b>Pamięć:</b> 8GB DDR4</p><p>✔️ <b>Dysk:</b> 256GB SSD</p><p>✔️ <b>Ekran:</b> 14", 1920 x 1080, Matowa</p><p>✔️ <b>Zainstalowany system:</b> Windows 11 Pro</p> <p>--------------------</p> <h2>Specyfikacja HP EliteBook 840 G6</h2> <p></p>
+<h2>Wydajność</h2><ul><li>Procesor: <b>i5 - 8365U, 6MB Cache, 8 gen., 4 rdzenie</b></li><li>Pamięć RAM: <b>8GB DDR4</b></li><li>Dysk: <b>256GB SSD</b></li></ul><h2>Ekran i obraz</h2><ul><li>Ekran: <b>14", 1920 x 1080, Matowa</b></li><li>Grafika: <b>Intel UHD Graphics 620</b></li><li>Kamera: <b>Tak, wbudowana</b></li></ul><h2>Klawiatura i wyposażenie</h2><ul><li>Klawiatura: <b>QWERTY PL</b></li><li>Zainstalowany system: <b>Windows 11 Pro</b></li><li>Napęd: <b>Beznapędowy</b></li><li>Bateria: <b>Oryginalna, od 1h do 4h (używana)</b></li><li>W zestawie: <b>Zasilacz z przewodem</b></li></ul> <h2>Bogaty zestaw portów i złączy</h2><ul><li>USB 3.2 Gen. 1 - 2 szt. USB Typu-C (z Thunderbolt™ 3) - 1 szt. HDMI 1.4 - 1 szt. RJ-45 (LAN) - 1 szt. Wyjście słuchawkowe/wejście mikrofonowe - 1 szt. Czytnik Smart Card - 1 szt. DC-in (wejście zasilania) - 1 szt. Złącze stacji dokującej - 1 szt.</li></ul><h2>Waga i wymiary</h2><ul><li>Waga: <b>1,48 kg</b></li><li>Wymiary: <b>32,61 × 23,42 × 1,8 cm</b> (szerokość × głębokość × wysokość)</li></ul> <p>--------------------</p> <h2>Dlaczego warto?</h2><p><b>Sprzęt w bardzo dobrym stanie technicznym, w 100% sprawny. Laptopy klasy A- zostały dokładnie przetestowane, skonfigurowane i przygotowane do dalszej pracy.</b></p><p>Stan obudowy: Normalne ślady użytkowania, ekran: możliwe drobne ryski, otarcia, poświatki. Każdy laptop przechodzi szczegółowe testy sprawności, podczas których sprawdzamy jego najważniejsze podzespoły i funkcje. Następnie sprzęt jest dokładnie czyszczony, konfigurowany i przygotowywany do użytkowania, aby po otrzymaniu można było od razu rozpocząć pracę.</p><p><b>✔️ Kupujesz sprawdzony, przetestowany i przygotowany do pracy sprzęt.</b></p> <p>--------------------</p> <h2>Dla kogo HP EliteBook 840 G6?</h2> <p>EliteBook 840 G6 sprawdzi się wszędzie tam, gdzie laptop jest w ciągłym ruchu, a przy tym musi być gotowy do prezentacji, rozmów online i pracy z dokumentami.</p><ul><li><b>Wykładowcy i trenerzy</b> - Prowadzisz zajęcia na sali i online, więc przenosisz laptop z gabinetu do auli, podłączasz go do rzutnika i łączysz się z uczestnikami przez Teams.</li><li><b>Biuro i mała firma</b> - Codziennie otwierasz załączniki od klientów, pracujesz w arkuszach i na wideospotkaniach, a w biurze jednym kablem podłączasz monitor, sieć i zasilanie.</li><li><b>Praca zdalna</b> - Pracujesz raz z domu, raz z pociągu lub kawiarni, potrzebujesz lekkiego sprzętu z dobrym mikrofonem i krótkim czasem doładowania w przerwie między zadaniami.</li></ul><p>Dodatkowym argumentem jest niska zawartość halogenów i certyfikat TCO, czyli niezależne potwierdzenie, że sprzęt IT powstał z poszanowaniem środowiska i zasad odpowiedzialnej produkcji.</p> <p>--------------------</p> <h2>Aluminium 1,79 cm i od 1,48 kg w torbie</h2><p><b>Smukła aluminiowa obudowa o grubości 1,79 cm i wadze od 1,48 kg</b> sprawia, że laptop nie obciąża torby, nawet gdy dokładasz do niej teczkę z dokumentami. Spokojnie przenosisz go z biurka na spotkanie i z powrotem.</p><p><b>Stonowane, srebrne wykończenie</b> sprawia, że laptop wygląda profesjonalnie na biurku klienta, na sali konferencyjnej i na prezentacji przed dużą grupą.</p>
+<p></p> <p></p>
+<h2>Core i5 z Turbo Boost do 4,1 GHz i miejsce na rozbudowę</h2><p><b>Czterordzeniowy Intel Core i5-8365U z Turbo Boost do 4,1 GHz</b> pozwala prowadzić jednocześnie prezentację, wideokonferencję i przeglądarkę z otwartymi materiałami, bez długiego czekania na przełączanie okien.</p><p><b>Dwa wymienne sloty pamięci RAM SO-DIMM (do 32 GB)</b> oraz gniazdo na dysk ułatwiają rozbudowę, gdy z czasem przybędzie plików, nagrań i projektów. Dzięki temu nie musisz od razu kupować nowego sprzętu.</p><p>W tej ofercie otrzymujesz <b>8GB DDR4 oraz dysk SSD 256 GB</b>.</p> <h2>14 cali Full HD z czujnikiem światła</h2><p><b>14-calowy ekran Full HD z wąskimi ramkami</b> daje dużo miejsca na ekranie bez powiększania laptopa. Obok slajdu lub dokumentu zmieścisz otwarte notatki, więc nie musisz co chwilę przełączać okien.</p><p><b>Czujnik światła otoczenia</b> sam dopasowuje jasność ekranu, gdy przygaszasz światło do prezentacji lub przechodzisz z jasnego okna w głąb pomieszczenia. Nie szukasz wtedy ustawień jasności w trakcie pracy.</p><p>W tym egzemplarzu: ekran <b>14", 1920 x 1080, Matowa</b>, grafika <b>Intel UHD Graphics 620</b>.</p>
+<p></p> <p>--------------------</p> <h2>Trzy warstwy ochrony HP: Sure Start, Sure Sense i Sure Click</h2><p><b>HP Sure Start Gen5</b> chroni BIOS, czyli podstawowe oprogramowanie uruchamiające laptop. Gdy zostanie uszkodzony lub zaatakowany, sprzęt sam przywraca go z czystej kopii, więc nie musisz oddawać laptopa do serwisu. <b>HP Sure Sense</b> wykorzystuje sztuczną inteligencję, która wyłapuje także nowe, nieznane rodzaje złośliwego oprogramowania, i dobrze sprawdza się, gdy codziennie trafiają do ciebie dziesiątki plików.</p><p><b>HP Sure Click</b> otwiera strony i załączniki od nieznanych nadawców w odizolowanym środowisku. Jeśli plik okaże się groźny, zagrożenie zostaje zamknięte w tej odizolowanej przestrzeni i nie dociera do reszty systemu.</p> <p>--------------------</p> <p></p>
+<h2>Klawiatura odporna na zachlapanie i szybkie połączenia</h2><p><b>Klawiatura HP Premium Collaboration odporna na zachlapanie, z odpływem cieczy</b> daje spokój, gdy obok laptopa stoi butelka wody lub kubek z kawą. Przypadkowo rozlany płyn nie musi oznaczać utraty pracy i kosztownej naprawy.</p><p><b>Klawisze do obsługi połączeń w rzędzie funkcyjnym</b> pozwalają odebrać lub zakończyć rozmowę w Teams jednym ruchem. <b>Precyzyjny touchpad z gestami wielodotykowymi</b> ułatwia przełączanie slajdów i okien, gdy stoisz przy laptopie i nie masz pod ręką myszki.</p> <h2>Głośniki Bang & Olufsen i trzy mikrofony z redukcją szumów</h2><p><b>Głośniki Bang & Olufsen skierowane w górę</b> wypełniają dźwiękiem małe pomieszczenie, więc w kameralnym gronie puścisz krótki film bez zewnętrznego nagłośnienia.</p><p><b>Trzy mikrofony, w tym jeden skierowany na zewnątrz, z redukcją szumów HP</b> wychwytują twój głos i tłumią hałas z otoczenia. Dzięki temu rozmówcy online słyszą cię wyraźnie, także podczas spotkań hybrydowych.</p>
+<p></p> <p></p>
+<h2>HDMI, RJ-45, Thunderbolt i ładowanie do 50% w 30 minut</h2><p><b>Pełnowymiarowe HDMI</b> pozwala od razu podłączyć rzutnik lub monitor, bez szukania przejściówki. <b>Dwa USB-A</b> obsłużą pilot do prezentacji i pendrive, a <b>gniazdo sieciowe RJ-45</b> da stabilne połączenie, gdy Wi-Fi zawodzi.</p><p><b>Port Thunderbolt w USB-C</b> (szybkie złącze do transmisji danych i obrazu) wraz z <b>bocznym złączem dokującym</b> pozwala jednym ruchem podłączyć monitor, sieć i zasilanie w biurze. <b>Szybkie ładowanie do 50% w około 30 minut</b> (zasilacz min. 65 W, laptop wyłączony lub uśpiony) przyda się, gdy między zadaniami masz tylko krótką przerwę.</p> <p>--------------------</p> <p></p> <h2>💻 Oprogramowanie – gotowy do pracy od razu!</h2><p>Windows 11 Pro – zainstalowany system operacyjny, gotowy do użytkowania, z wbudowanym antywirusem Microsoft Defender, zapewniającym ochronę przed wirusami i innymi zagrożeniami bez dodatkowych opłat.</p><p><b>🎁 Darmowe narzędzia Microsoft</b></p><p>Po zalogowaniu na bezpłatne konto Microsoft zyskujesz dostęp do:</p><ul><li>Microsoft Word, Excel i PowerPoint Online – twórz i edytuj dokumenty, arkusze kalkulacyjne oraz prezentacje <b>bezpośrednio w przeglądarce</b>.</li><li>Microsoft Copilot – asystent sztucznej inteligencji (AI), który pomaga pisać teksty, szukać informacji i odpowiadać na pytania. <b>Dostępny w przeglądarce i aplikacji.</b></li><li>OneDrive – <b>5 GB za darmo </b>– przechowuj dokumenty i pliki w chmurze, z dostępem z różnych urządzeń.</li></ul><p>Darmowe usługi wymagają konta Microsoft i dostępu do Internetu. Oferta nie obejmuje płatnej subskrypcji Microsoft 365 ani desktopowego pakietu Office.</p> <p>--------------------</p> <h2>Najczęstsze pytania</h2><p><b>Co jest w zestawie?</b></p><p>Zasilacz z przewodem.</p><p><b>Czy 8 GB RAM wystarczy do pracy?</b></p><p>8 GB RAM wystarczy do podstawowej pracy biurowej, przeglądania internetu, obsługi poczty, dokumentów i nauki. To rozsądna konfiguracja do codziennych, niewymagających zadań.</p><p><b>Czy laptop ma zainstalowany system?</b></p><p>Zainstalowany system: Windows 11 Pro.</p><p><b>Czy laptop ma kamerę?</b></p><p>Kamera: Tak, wbudowana.</p><p><b>Czy laptop nadaje się do Internetu?</b></p><p>Tak. Bez problemu obsłuży przeglądanie stron, pocztę, bankowość internetową i media społecznościowe.</p> <p>--------------------</p> <h2>Galeria zdjęć</h2> <p></p>
+<p></p> <p></p>
+<p></p> <p></p>
+<p></p> <p></p>
+<p></p> <p></p>
+<p></p> <p></p>
+<p></p> <p></p>
+<!----><hr/><p><strong>Laptop HP EliteBook 840 G6 i5-8365U 8GB 256GB SSD 14" FHD Win11 Pro [A-]</strong> pochodzi z oferty <strong>Kompre.pl</strong> – autoryzowanego sprzedawcy komputerów poleasingowych klasy biznes.</p>]]></desc>
+    <imgs>
+      <main url="https://a.allegroimg.com/original/110f21/84ac2522428d8d3dc5db0a9af8b8"/>
+      <i url="https://a.allegroimg.com/original/11fa3b/50331e5d4623bf1962933a7c69f4"/>
+      <i url="https://a.allegroimg.com/original/11cba1/12c756e2450e876af489d805a992"/>
+      <i url="https://a.allegroimg.com/original/114a50/074af6384ffdb4fb7aa939f74225"/>
+      <i url="https://a.allegroimg.com/original/111064/7c13b1fb4b5486340caed09dabcf"/>
+      <i url="https://a.allegroimg.com/original/11eaa2/98f5fe2749ef952f56f6f35bf876"/>
+      <i url="https://a.allegroimg.com/original/11621c/4c125f584f94bbc1e54c19d15d03"/>
+      <i url="https://a.allegroimg.com/original/11637a/c65e8e854aa48c64ccf9b68f639a"/>
+      <i url="https://a.allegroimg.com/original/11f8ee/b1748c6f4f3b9fff9c21a7b9a56d"/>
+      <i url="https://a.allegroimg.com/original/110afe/b237305b4040874ac1e78634ab25"/>
+      <i url="https://a.allegroimg.com/original/1149e6/2d85ef654ce4a954e15d45e8be44"/>
+      <i url="https://a.allegroimg.com/original/11bf94/3f271215417d9fc4285cee6683c3"/>
+      <i url="https://a.allegroimg.com/original/11877f/b4ed7f9d4d06b5ff50ac3854b804"/>
+      <i url="https://a.allegroimg.com/original/119d8a/796832f449458977ad6df9f1723a"/>
+      <i url="https://a.allegroimg.com/original/11b304/9689e92743efaed2b0fd6b10646f"/>
+    </imgs>
+    <attrs>
+      <a name="Producent">HP.</a>
+      <a name="Kod producenta">HP EliteBook 840 G6 i5-8365U 8GB 256GB NVMe</a>
+      <a name="Model">EliteBook 840 G6</a>
+      <a name="Sygnatura/SKU Sprzedającego">shoper:7854</a>
+      <a name="Model procesora">Intel Core i5-8365U</a>
+      <a name="Seria procesora">Intel Core i5</a>
+      <a name="Taktowanie bazowe procesora [GHz]">1.6</a>
+      <a name="Taktowanie maksymalne procesora [GHz]">4.1</a>
+      <a name="Liczba rdzeni procesora">4</a>
+      <a name="Typ pamięci RAM">DDR4</a>
+      <a name="Pamięć RAM (zainstalowana)">8 GB</a>
+      <a name="Typ dysku twardego">SSD</a>
+      <a name="Pojemność dysku [GB]">256</a>
+      <a name="Interfejs dysku">M.2</a>
+      <a name="Chipset karty graficznej">Intel UHD Graphics 620</a>
+      <a name="Rodzaj karty graficznej">Grafika zintegrowana</a>
+      <a name="Przekątna ekranu">14"</a>
+      <a name="Ekran dotykowy">Nie</a>
+      <a name="Rozdzielczość">1920 x 1080</a>
+      <a name="Typ matrycy">IPS</a>
+      <a name="Powłoka matrycy">matowa</a>
+      <a name="Złącza">HDMI|minijack 3,5 mm (audio)|RJ-45|USB 3.0|USB 3.0 typ C</a>
+      <a name="Komunikacja">Bluetooth|LAN 10/100/1000 Mbps|Wi-Fi</a>
+      <a name="System operacyjny">Windows 11 Professional</a>
+      <a name="Układ klawiatury">PL (qwerty)</a>
+      <a name="Stan">Poleasingowy</a>
+      <a name="Gwarancja">12</a>
+      <a name="Dysk SSD">256 GB</a>
+      <a name="Pamięć karty graficznej">Współdzielona z RAM</a>
+    </attrs>
+  </o>
+  <o id="19184134374" url="https://allegro.pl/oferta/19184134374" price="999.00" avail="1" stock="46" basket="1">
+    <cat>Laptopy poleasingowe</cat>
+    <name>Laptop HP EliteBook 840 G6 i7-8665U 8GB 256GB SSD 14" FHD Win11 Pro [A-]</name>
+    <desc><![CDATA[<h1>Laptop HP EliteBook 840 G6 i7-8665U 8GB 256GB SSD 14" FHD Win11 Pro [A-]</h1> <p></p>
+<p><b>HP EliteBook 840 G6 to 14-calowy biznesowy laptop w smukłej aluminiowej obudowie o grubości 1,79 cm.</b> Czterordzeniowy <b>Intel Core i7-8665U</b> poradzi sobie z arkuszami i montażem nagrań, <b>ekran Full HD</b> daje miejsce na dwa okna obok siebie, a <b>port Thunderbolt</b> pozwala podłączyć monitor, sieć i zasilanie jednym kablem.</p><p>✔️ <b>Procesor:</b> i7 - 8665U, 8MB Cache, 8 gen.</p><p>✔️ <b>Pamięć:</b> 8GB DDR4</p><p>✔️ <b>Dysk:</b> 256GB SSD</p><p>✔️ <b>Ekran:</b> 14", 1920 x 1080, Matowa</p><p>✔️ <b>Zainstalowany system:</b> Windows 11 Pro</p> <p>--------------------</p> <h2>Specyfikacja HP EliteBook 840 G6</h2> <p></p>
+<h2>Wydajność</h2><ul><li>Procesor: <b>i7 - 8665U, 8MB Cache, 8 gen., 4 rdzenie</b></li><li>Pamięć RAM: <b>8GB DDR4</b></li><li>Dysk: <b>256GB SSD</b></li></ul><h2>Ekran i obraz</h2><ul><li>Ekran: <b>14", 1920 x 1080, Matowa</b></li><li>Grafika: <b>Intel UHD Graphics 620</b></li><li>Kamera: <b>Tak, wbudowana</b></li></ul><h2>Klawiatura i wyposażenie</h2><ul><li>Klawiatura: <b>QWERTY PL, Podświetlana</b></li><li>Zainstalowany system: <b>Windows 11 Pro</b></li><li>Napęd: <b>Beznapędowy</b></li><li>Bateria: <b>Oryginalna, od 1h do 4h (używana)</b></li><li>W zestawie: <b>Zasilacz z przewodem</b></li></ul> <h2>Bogaty zestaw portów i złączy</h2><ul><li>USB 3.2 Gen. 1 - 2 szt. USB Typu-C (z Thunderbolt™ 3) - 1 szt. HDMI 1.4 - 1 szt. RJ-45 (LAN) - 1 szt. Wyjście słuchawkowe/wejście mikrofonowe - 1 szt. Czytnik Smart Card - 1 szt. DC-in (wejście zasilania) - 1 szt. Złącze stacji dokującej - 1 szt.</li></ul><h2>Waga i wymiary</h2><ul><li>Waga: <b>1,48 kg</b></li><li>Wymiary: <b>32,61 × 23,42 × 1,8 cm</b> (szerokość × głębokość × wysokość)</li></ul> <p>--------------------</p> <h2>Dlaczego warto?</h2><p><b>Sprzęt w bardzo dobrym stanie technicznym, w 100% sprawny. Laptopy klasy A- zostały dokładnie przetestowane, skonfigurowane i przygotowane do dalszej pracy.</b></p><p>Stan obudowy: Normalne ślady użytkowania, ekran: możliwe drobne ryski, otarcia, poświatki. Każdy laptop przechodzi szczegółowe testy sprawności, podczas których sprawdzamy jego najważniejsze podzespoły i funkcje. Następnie sprzęt jest dokładnie czyszczony, konfigurowany i przygotowywany do użytkowania, aby po otrzymaniu można było od razu rozpocząć pracę.</p><p><b>✔️ Kupujesz sprawdzony, przetestowany i przygotowany do pracy sprzęt.</b></p> <p>--------------------</p> <h2>Dla kogo HP EliteBook 840 G6?</h2> <p>Ten model sprawdzi się wszędzie tam, gdzie laptop przechodzi z biurka do sali, na spotkanie online i z powrotem.</p><ul><li><b>Wykładowca i trener</b> - Z gabinetu do auli zabierasz laptopa razem z plikiem papierów, na katedrze wygląda profesjonalnie, a wykład hybrydowy prowadzisz tak, że słuchacze online dobrze cię słyszą.</li><li><b>Biuro i mała firma</b> - Przy biurku podłączasz monitor i sieć jednym ruchem, a w drodze na spotkanie z klientem nosisz laptopa, który nie obciąża torby.</li><li><b>Praca zdalna</b> - Codzienne rozmowy przez Teams, praca na dużych arkuszach i bezpieczne otwieranie załączników z poczty, niezależnie od tego, czy pracujesz z domu, czy z kawiarni.</li></ul><p>To następca EliteBooka 840 G5 w tej samej sprawdzonej, aluminiowej konstrukcji, a niska zawartość halogenów i certyfikat TCO (międzynarodowy certyfikat odpowiedzialnej produkcji sprzętu IT) ułatwiają zakup firmom, które zwracają uwagę na ekologię.</p> <p>--------------------</p> <h2>Aluminiowa obudowa, którą ledwo czuć w torbie</h2><p><b>Smukła aluminiowa obudowa</b> o grubości 1,79 cm i wadze od 1,48 kg mieści się w każdej torbie, więc w drodze między biurem, salą a domem nie obciąża ramienia. Wymiary 326,1 × 234,2 mm sprawiają, że laptop zmieści się też na małym stoliku.</p><p><b>Stonowane, srebrne wykończenie</b> HP EliteBook 840 G6 wygląda poważnie na biurku i na spotkaniu, więc sprzęt nie odciąga uwagi od tego, co pokazujesz na ekranie.</p>
+<p></p> <p></p>
+<h2>Czterordzeniowy Core i7 z miejscem na rozbudowę</h2><p><b>Czterordzeniowy Intel Core i7-8665U</b> ósmej generacji z 8 MB pamięci podręcznej i Turbo Boost do 4,8 GHz (czyli automatycznym podkręcaniem procesora, gdy rośnie obciążenie) sprawnie obrabia dane i montuje nagrania. Dzięki temu nie czekasz długo na wyniki.</p><p><b>Dwa wymienne sloty pamięci RAM SO-DIMM</b> (do 32 GB) oraz <b>slot na dysk</b> pozwalają z czasem dołożyć pamięci i miejsca. Gdy przybędzie materiałów, nagrań i projektów, nie musisz zmieniać całego laptopa.</p><p>W tej ofercie otrzymujesz <b>8GB DDR4 oraz dysk SSD 256 GB</b>.</p> <h2>Ekran Full HD z wąskimi ramkami i czujnikiem światła</h2><p><b>14-calowy ekran Full HD z wąskimi ramkami</b> daje dużo miejsca w kompaktowej obudowie. Obok slajdów lub dokumentu zmieścisz więc otwarte notatki.</p><p><b>Czujnik światła otoczenia</b> sam dopasowuje ekran do warunków, więc gdy przygaszasz światło do prezentacji, nie musisz ręcznie poprawiać ustawień.</p><p>W tym egzemplarzu: ekran <b>14", 1920 x 1080, Matowa</b>, grafika <b>Intel UHD Graphics 620</b>.</p>
+<p></p> <p>--------------------</p> <h2>Trzy warstwy ochrony HP przed atakami</h2><p><b>HP Sure Start Gen5</b> pilnuje BIOS-u, czyli podstawowego oprogramowania uruchamiającego komputer. Gdy zostanie uszkodzony lub zaatakowany, laptop sam przywróci go z czystej kopii. <b>HP Sure Sense</b> wykorzystuje sztuczną inteligencję, która wyłapuje także nowe, nieznane rodzaje złośliwego oprogramowania, więc masz spokój przy dziesiątkach wiadomości dziennie.</p><p><b>HP Sure Click</b> uruchamia strony i pliki w odizolowanym środowisku, dzięki temu możesz otworzyć załącznik od nieznanego nadawcy bez ryzyka dla reszty systemu.</p> <p>--------------------</p> <p></p>
+<h2>Klawiatura odporna na zachlapanie i dokładny touchpad</h2><p><b>Klawiatura HP Premium Collaboration</b> jest odporna na zachlapanie i ma odpływ cieczy. Butelka wody obok laptopa przestaje być powodem do obaw, a przypadkowo rozlana kropla nie kończy pracy. W rzędzie funkcyjnym znajdziesz <b>klawisze do obsługi połączeń</b>, które skracają drogę do odebrania lub zakończenia rozmowy w Teams.</p><p><b>Precyzyjny touchpad z gestami wielodotykowymi</b> pozwala przełączać slajdy i okna bez myszki, także gdy stoisz przy laptopie.</p> <h2>Głośniki Bang & Olufsen i trzy mikrofony</h2><p><b>Głośniki Bang & Olufsen</b>, duńskiej marki sprzętu audio klasy premium, skierowane są w górę. Dzięki temu w małej sali puścisz krótki film bez zewnętrznego nagłośnienia.</p><p><b>Trzy mikrofony</b>, w tym jeden skierowany na zewnątrz, i <b>redukcja szumów HP</b> sprawiają, że rozmówcy słyszą cię wyraźnie. Dotyczy to zarówno spotkań online, jak i wykładów hybrydowych.</p>
+<p></p> <p></p>
+<h2>HDMI, RJ-45 i Thunderbolt, czyli mniej przejściówek</h2><p><b>Pełnowymiarowe HDMI</b> pozwala od razu podłączyć rzutnik lub monitor, bez szukania przejściówki. <b>Dwa porty USB-A</b> obsłużą pilota do prezentacji i pendrive, a <b>gniazdo sieciowe RJ-45</b> da stabilne łącze, gdy Wi-Fi zawodzi.</p><p><b>Port Thunderbolt w USB-C</b>, czyli szybkie złącze do przesyłu obrazu, danych i zasilania, oraz <b>boczne złącze dokujące</b> pozwalają przy biurku jednym ruchem podłączyć monitor, sieć i zasilanie. <b>Szybkie ładowanie</b> do 50% w około 30 minut (zasilacz min. 65 W, laptop wyłączony lub uśpiony) przydaje się, gdy między zajęciami masz tylko krótką przerwę.</p> <p>--------------------</p> <p></p> <h2>💻 Oprogramowanie – gotowy do pracy od razu!</h2><p>Windows 11 Pro – zainstalowany system operacyjny, gotowy do użytkowania, z wbudowanym antywirusem Microsoft Defender, zapewniającym ochronę przed wirusami i innymi zagrożeniami bez dodatkowych opłat.</p><p><b>🎁 Darmowe narzędzia Microsoft</b></p><p>Po zalogowaniu na bezpłatne konto Microsoft zyskujesz dostęp do:</p><ul><li>Microsoft Word, Excel i PowerPoint Online – twórz i edytuj dokumenty, arkusze kalkulacyjne oraz prezentacje <b>bezpośrednio w przeglądarce</b>.</li><li>Microsoft Copilot – asystent sztucznej inteligencji (AI), który pomaga pisać teksty, szukać informacji i odpowiadać na pytania. <b>Dostępny w przeglądarce i aplikacji.</b></li><li>OneDrive – <b>5 GB za darmo </b>– przechowuj dokumenty i pliki w chmurze, z dostępem z różnych urządzeń.</li></ul><p>Darmowe usługi wymagają konta Microsoft i dostępu do Internetu. Oferta nie obejmuje płatnej subskrypcji Microsoft 365 ani desktopowego pakietu Office.</p> <p>--------------------</p> <h2>Najczęstsze pytania</h2><p><b>Jaką konfigurację kupuję?</b></p><p>Ta oferta dotyczy laptopa z 8 GB RAM i dyskiem SSD 256 GB. Inne konfiguracje znajdziesz w innych ofertach.</p><p><b>Czy 8 GB RAM wystarczy do pracy?</b></p><p>8 GB RAM wystarczy do podstawowej pracy biurowej, przeglądania internetu, obsługi poczty, dokumentów i nauki. To rozsądna konfiguracja do codziennych, niewymagających zadań.</p><p><b>Czy laptop ma kamerę?</b></p><p>Kamera: Tak, wbudowana.</p><p><b>Czy laptop nadaje się do pracy biurowej?</b></p><p>Tak. Sprawdzi się przy dokumentach, arkuszach kalkulacyjnych, poczcie i pracy w przeglądarce.</p><p><b>Czy laptop nadaje się do filmów?</b></p><p>Tak. Możesz na nim oglądać filmy i seriale w serwisach streamingowych oraz z plików na dysku.</p> <p>--------------------</p> <h2>Galeria zdjęć</h2> <p></p>
+<p></p> <p></p>
+<p></p> <p></p>
+<p></p> <p></p>
+<p></p> <p></p>
+<p></p> <p></p>
+<p></p> <p></p>
+<!----><hr/><p><strong>Laptop HP EliteBook 840 G6 i7-8665U 8GB 256GB SSD 14" FHD Win11 Pro [A-]</strong> pochodzi z oferty <strong>Kompre.pl</strong> – autoryzowanego sprzedawcy komputerów poleasingowych klasy biznes.</p>]]></desc>
+    <imgs>
+      <main url="https://a.allegroimg.com/original/110f21/84ac2522428d8d3dc5db0a9af8b8"/>
+      <i url="https://a.allegroimg.com/original/11fa3b/50331e5d4623bf1962933a7c69f4"/>
+      <i url="https://a.allegroimg.com/original/11cba1/12c756e2450e876af489d805a992"/>
+      <i url="https://a.allegroimg.com/original/114a50/074af6384ffdb4fb7aa939f74225"/>
+      <i url="https://a.allegroimg.com/original/111064/7c13b1fb4b5486340caed09dabcf"/>
+      <i url="https://a.allegroimg.com/original/11eaa2/98f5fe2749ef952f56f6f35bf876"/>
+      <i url="https://a.allegroimg.com/original/11621c/4c125f584f94bbc1e54c19d15d03"/>
+      <i url="https://a.allegroimg.com/original/11637a/c65e8e854aa48c64ccf9b68f639a"/>
+      <i url="https://a.allegroimg.com/original/11f8ee/b1748c6f4f3b9fff9c21a7b9a56d"/>
+      <i url="https://a.allegroimg.com/original/110afe/b237305b4040874ac1e78634ab25"/>
+      <i url="https://a.allegroimg.com/original/1149e6/2d85ef654ce4a954e15d45e8be44"/>
+      <i url="https://a.allegroimg.com/original/11bf94/3f271215417d9fc4285cee6683c3"/>
+      <i url="https://a.allegroimg.com/original/11877f/b4ed7f9d4d06b5ff50ac3854b804"/>
+      <i url="https://a.allegroimg.com/original/119d8a/796832f449458977ad6df9f1723a"/>
+      <i url="https://a.allegroimg.com/original/11b304/9689e92743efaed2b0fd6b10646f"/>
+    </imgs>
+    <attrs>
+      <a name="Producent">HP.</a>
+      <a name="Kod producenta">EliteBook 840 G6 i7-8665U 8GB 256GB A</a>
+      <a name="Model">EliteBook 840 G6</a>
+      <a name="Sygnatura/SKU Sprzedającego">shoper:10383</a>
+      <a name="Model procesora">Intel Core i7-8665U</a>
+      <a name="Seria procesora">Intel Core i7</a>
+      <a name="Liczba rdzeni procesora">4</a>
+      <a name="Typ pamięci RAM">DDR4</a>
+      <a name="Pamięć RAM (zainstalowana)">8 GB</a>
+      <a name="Typ dysku twardego">SSD</a>
+      <a name="Pojemność dysku [GB]">256</a>
+      <a name="Chipset karty graficznej">Intel UHD Graphics 620</a>
+      <a name="Pamięć karty graficznej">współdzielona</a>
+      <a name="Rodzaj karty graficznej">Grafika zintegrowana</a>
+      <a name="Przekątna ekranu">14"</a>
+      <a name="Ekran dotykowy">Nie</a>
+      <a name="Rozdzielczość">1920 x 1080</a>
+      <a name="Powłoka matrycy">matowa</a>
+      <a name="Złącza">HDMI|minijack 3,5 mm (audio)|RJ-45|Thunderbolt|USB 3.2 typ A Gen 1</a>
+      <a name="Komunikacja">Bluetooth|Wi-Fi</a>
+      <a name="System operacyjny">Windows 11 Professional</a>
+      <a name="Układ klawiatury">PL (qwerty)</a>
+      <a name="Stan">Poleasingowy</a>
+      <a name="Gwarancja">12</a>
+      <a name="Dysk SSD">256 GB</a>
+    </attrs>
+  </o>
+  <o id="19184137079" url="https://allegro.pl/oferta/19184137079" price="1049.00" avail="1" stock="15" basket="1">
+    <cat>Laptopy poleasingowe</cat>
+    <name>Laptop LENOVO ThinkPad T14 Gen 1 i5-10210U 16GB 256GB SSD 14" FHD [A-]</name>
+    <desc><![CDATA[<h1>Laptop LENOVO ThinkPad T14 Gen 1 i5-10210U 16GB 256GB SSD 14" FHD [A-]</h1> <p></p>
+<p><b>ThinkPad T14 Gen 1</b> to biznesowy laptop z obudową z tworzywa wzmacnianego włóknem szklanym i magnezową płytą pod klawiaturą. Wożenie go w plecaku nie robi na nim wrażenia, <b>klawiatura odporna na zachlapanie</b> wybacza wypadki z kawą, a <b>ekran rozkładany do 180°</b> pozwala pokazać pracę osobie siedzącej naprzeciwko.</p><p>✔️ <b>Procesor:</b> i5 - 10210U, 6MB Cache, 10 gen.</p><p>✔️ <b>Pamięć:</b> 16GB DDR4</p><p>✔️ <b>Dysk:</b> 256GB SSD</p><p>✔️ <b>Ekran:</b> 14", 1920 x 1080, Matowa</p><p>✔️ <b>Zainstalowany system:</b> Windows 11 Pro</p> <p>--------------------</p> <h2>Specyfikacja LENOVO ThinkPad T14 Gen 1</h2> <p></p>
+<h2>Wydajność</h2><ul><li>Procesor: <b>i5 - 10210U, 6MB Cache, 10 gen., 4 rdzenie</b></li><li>Pamięć RAM: <b>16GB DDR4</b></li><li>Dysk: <b>256GB SSD</b></li></ul><h2>Ekran i obraz</h2><ul><li>Ekran: <b>14", 1920 x 1080, Matowa</b></li><li>Grafika: <b>Intel UHD Graphics dla procesorów Intel 10 gen.</b></li><li>Kamera: <b>Tak, wbudowana</b></li></ul><h2>Klawiatura i wyposażenie</h2><ul><li>Klawiatura: <b>QWERTY PL</b></li><li>Zainstalowany system: <b>Windows 11 Pro</b></li><li>Napęd: <b>Beznapędowy</b></li><li>Bateria: <b>Oryginalna, od 1h do 4h (używana)</b></li><li>W zestawie: <b>Zasilacz z przewodem</b></li></ul> <h2>Bogaty zestaw portów i złączy</h2><ul><li>1 x HDMI 1.4b 1 x USB Typu C / Thunderbolt 3 (które może również pełnić funkcję DisplayPort) 1 x USB Typu C (które może również pełnić funkcję DisplayPort) 2 x USB 3.2 Gen 1 1 x RJ-45 1 x Audio 1 x MicroSD</li></ul><h2>Waga i wymiary</h2><ul><li>Waga: <b>1,49 kg</b></li><li>Wymiary: <b>32,9 × 22,7 × 1,79 cm</b> (szerokość × głębokość × wysokość)</li></ul> <p>--------------------</p> <h2>Dlaczego warto?</h2><p><b>Sprzęt w bardzo dobrym stanie technicznym, w 100% sprawny. Laptopy klasy A- zostały dokładnie przetestowane, skonfigurowane i przygotowane do dalszej pracy.</b></p><p>Stan obudowy: Normalne ślady użytkowania, na klapie możliwy profesjonalnie wykonany skin, klawiatura odnowiona!, ekran: drobne ryski, otarcia, poświatki. Każdy laptop przechodzi szczegółowe testy sprawności, podczas których sprawdzamy jego najważniejsze podzespoły i funkcje. Następnie sprzęt jest dokładnie czyszczony, konfigurowany i przygotowywany do użytkowania, aby po otrzymaniu można było od razu rozpocząć pracę.</p><p><b>✔️ Kupujesz sprawdzony, przetestowany i przygotowany do pracy sprzęt.</b></p> <p>--------------------</p> <h2>Dla kogo Lenovo ThinkPad T14 Gen 1?</h2> <p>Ten ThinkPad sprawdzi się wszędzie tam, gdzie laptop codziennie jeździ w plecaku, dużo się na nim pisze i trzeba go podłączyć do wszystkiego, co akurat jest pod ręką.</p><ul><li><b>Student</b> - Pracę dyplomową piszesz w akademiku, a prezentację pokazujesz grupie przy stole, więc potrzebujesz sprzętu, który zniesie tramwaj, wykłady i energetyka wylanego o trzeciej w nocy.</li><li><b>Pierwsza praca</b> - Dostajesz sprzęt do codziennych dokumentów, arkuszy i spotkań. Chcesz, żeby wyglądał poważnie, nie wymagał przejściówek i działał bez dramatów przez kolejne lata.</li><li><b>Praca zdalna</b> - Raz siedzisz przy biurku, raz w pociągu, raz w kawiarni. Lekka, sztywna obudowa i komplet portów robią z każdego z tych miejsc normalne stanowisko pracy.</li></ul><p>To następca kultowego ThinkPada T490, sprzętu, który przez lata stał na biurkach w korporacjach, a teraz może pracować na twoje oceny albo twój awans.</p> <p>--------------------</p> <h2>Plecak pełen książek i obudowa, która się nie ugina</h2><p><b>Tworzywo wzmacniane w 50% włóknem szklanym</b> i <b>magnezowa płyta pod klawiaturą</b> dają obudowie sztywność, więc po wrzuceniu laptopa do plecaka z książkami nic się nie wygina ani nie skrzypi.</p><p>Przy tym wszystkim <b>waży 1,49 kg</b> i ma <b>17,9 mm grubości</b>, dzięki czemu nosisz go codziennie i nie czujesz, że dźwigasz cegłę.</p>
+<p></p> <p></p>
+<h2>Procesor i miejsce na rozbudowę, gdy zabraknie</h2><p><b>Procesor Intel Core i5-10210U z 6 MB pamięci podręcznej</b> (10. generacja) udźwignie dokumenty, arkusze, przeglądarkę z kilkoma kartami i wideorozmowę jednocześnie, bez zbędnego czekania.</p><p>Laptop ma <b>wolny slot pamięci RAM</b> i <b>gniazdo na dysk</b>. Kiedy za rok zabraknie miejsca, dokładasz podzespoły zamiast kupować nowy sprzęt, co oszczędza pieniądze i nerwy.</p><p>W tej ofercie otrzymujesz <b>16GB DDR4 oraz dysk SSD 256 GB</b>.</p> <h2>Ekran rozkładany płasko aż do 180°</h2><p><b>Zawias pozwala rozłożyć ekran do 180°</b>, więc ustawisz go tak, jak wygodnie ci akurat w pociągu, na kolanach czy na zatłoczonym biurku.</p><p>Nie musisz też szukać idealnego kąta, bo pełne rozłożenie sprawdza się tam, gdzie miejsca jest mało, a ekran trzeba ustawić po swojemu.</p><p>W tym egzemplarzu: ekran <b>14", 1920 x 1080, Matowa</b>, grafika <b>Intel UHD Graphics dla procesorów Intel 10 gen.</b>.</p>
+<p></p> <p>--------------------</p> <h2>Testy wojskowe MIL-STD-810G dla tramwajowych dni</h2><p>Lenovo ThinkPad T14 Gen 1 przeszedł <b>testy zgodne z normą MIL-STD-810G</b>, czyli wojskowym zestawem prób odporności na wstrząsy, upadki i skrajne warunki. Dzięki temu tramwaj w godzinach szczytu i życie w akademiku to dla niego zaledwie rozgrzewka.</p><p>Możesz więc zapomnieć o ciągłym uważaniu i po prostu używać laptopa tam, gdzie akurat potrzebujesz.</p> <p>--------------------</p> <p></p>
+<h2>Klawiatura ThinkPada, która wybacza energetyka</h2><p><b>Klawiatura z głębokim skokiem i wyprofilowanymi klawiszami</b> pozwala pisać szybko i pewnie, więc pracę dyplomową napiszesz szybciej, niż zdążysz ją odkładać na później. <b>Odporność na zachlapanie</b> sprawia, że chlapnięty energetyk o trzeciej w nocy przed kolokwium to jeszcze nie wyrok dla laptopa.</p><p><b>Czerwona kropka między G, H i B</b>, czyli TrackPoint, to drążek do sterowania kursorem bez odrywania rąk od klawiszy. W ciasnej ławce w auli nie potrzebujesz miejsca na myszkę.</p> <h2>Pokazujesz ekran grupie bez obracania laptopa</h2><p>Podczas projektu przy wspólnym stole <b>pełne rozłożenie zawiasu</b> pozwala odwrócić ekran w stronę osób naprzeciwko. Nikt nie musi się przeciskać na twoją stronę stołu.</p><p>Dzięki temu omawiasz pracę z całą grupą od razu, a laptop zostaje w miejscu i nie ciągnie za sobą kabli.</p>
+<p></p> <p></p>
+<h2>Komplet portów, żeby nie nosić przejściówek</h2><p>Masz tu <b>gniazdo sieciowe RJ-45</b>, <b>HDMI</b>, <b>dwa USB-A</b>, <b>dwa USB-C</b> i <b>czytnik microSD</b>, więc kabel w akademiku, rzutnik na zajęciach i karta z aparatu wchodzą bez żadnych przejściówek.</p><p><b>Jedno z gniazd USB-A działa nawet przy wyłączonym laptopie</b>, więc telefon możesz ładować nawet wtedy, gdy komputer leży zamknięty w plecaku, i dociągnie do końca ostatniego wykładu.</p> <p>--------------------</p> <p></p> <h2>💻 Oprogramowanie – gotowy do pracy od razu!</h2><p>Windows 11 Pro – zainstalowany system operacyjny, gotowy do użytkowania, z wbudowanym antywirusem Microsoft Defender, zapewniającym ochronę przed wirusami i innymi zagrożeniami bez dodatkowych opłat.</p><p><b>🎁 Darmowe narzędzia Microsoft</b></p><p>Po zalogowaniu na bezpłatne konto Microsoft zyskujesz dostęp do:</p><ul><li>Microsoft Word, Excel i PowerPoint Online – twórz i edytuj dokumenty, arkusze kalkulacyjne oraz prezentacje <b>bezpośrednio w przeglądarce</b>.</li><li>Microsoft Copilot – asystent sztucznej inteligencji (AI), który pomaga pisać teksty, szukać informacji i odpowiadać na pytania. <b>Dostępny w przeglądarce i aplikacji.</b></li><li>OneDrive – <b>5 GB za darmo </b>– przechowuj dokumenty i pliki w chmurze, z dostępem z różnych urządzeń.</li></ul><p>Darmowe usługi wymagają konta Microsoft i dostępu do Internetu. Oferta nie obejmuje płatnej subskrypcji Microsoft 365 ani desktopowego pakietu Office.</p> <p>--------------------</p> <h2>Najczęstsze pytania</h2><p><b>Czy 16 GB RAM wystarczy do pracy?</b></p><p>16 GB RAM to dobry wybór do pracy biurowej, wielu otwartych kart przeglądarki, arkuszy kalkulacyjnych i jednoczesnego korzystania z kilku aplikacji. Zapewnia większy komfort wielozadaniowości niż 8 GB.</p><p><b>Czy laptop ma zainstalowany system?</b></p><p>Zainstalowany system: Windows 11 Pro.</p><p><b>Czy laptop ma kamerę?</b></p><p>Kamera: Tak, wbudowana.</p><p><b>Czy laptop nadaje się do pracy zdalnej i wideokonferencji?</b></p><p>Tak. Laptop ma wbudowaną kamerę, więc weźmiesz udział w spotkaniach przez Teams, Zoom czy Google Meet.</p><p><b>Czy laptop nadaje się do pracy biurowej?</b></p><p>Tak. Sprawdzi się przy dokumentach, arkuszach kalkulacyjnych, poczcie i pracy w przeglądarce.</p> <p>--------------------</p> <h2>Galeria zdjęć</h2> <p></p>
+<p></p> <p></p>
+<p></p> <p></p>
+<p></p> <p></p>
+<p></p> <p></p>
+<!----><hr/><p><strong>Laptop LENOVO ThinkPad T14 Gen 1 i5-10210U 16GB 256GB SSD 14" FHD [A-]</strong> pochodzi z oferty <strong>Kompre.pl</strong> – autoryzowanego sprzedawcy komputerów poleasingowych klasy biznes.</p>]]></desc>
+    <imgs>
+      <main url="https://a.allegroimg.com/original/112f17/7022a8844e18a47b227fc73057d1"/>
+      <i url="https://a.allegroimg.com/original/1114e0/39bb51d442cc97d18205f4769455"/>
+      <i url="https://a.allegroimg.com/original/117525/d4db57fc4635b1249dc83d64b2a2"/>
+      <i url="https://a.allegroimg.com/original/1180d5/2fe2c59749808535cd5e17812771"/>
+      <i url="https://a.allegroimg.com/original/11be7e/f6aa90424acca244465018b810e7"/>
+      <i url="https://a.allegroimg.com/original/11ab7b/d294ed3944649e4973f6b222f9cf"/>
+      <i url="https://a.allegroimg.com/original/115252/0e7ab9d54c00a0e4c41d107a9ea7"/>
+      <i url="https://a.allegroimg.com/original/114b9c/9009388e4273a6686de9fd383f27"/>
+      <i url="https://a.allegroimg.com/original/11f1e9/8e8e7b83450181ff74cbbc8a52c6"/>
+      <i url="https://a.allegroimg.com/original/118508/c03929ef4faa9c15d755d09fb4a9"/>
+      <i url="https://a.allegroimg.com/original/11b304/9689e92743efaed2b0fd6b10646f"/>
+    </imgs>
+    <attrs>
+      <a name="Producent">Lenovo.</a>
+      <a name="Kod producenta">ThinkPad T14 Gen 1 i5-10210U 16GB 256GB A</a>
+      <a name="Model">ThinkPad T14 Gen 1</a>
+      <a name="Sygnatura/SKU Sprzedającego">shoper:10499</a>
+      <a name="Model procesora">Intel Core i5-10210U</a>
+      <a name="Seria procesora">Intel Core i5</a>
+      <a name="Taktowanie bazowe procesora [GHz]">1.6</a>
+      <a name="Taktowanie maksymalne procesora [GHz]">4.2</a>
+      <a name="Liczba rdzeni procesora">4</a>
+      <a name="Pamięć podręczna procesora [MB]">6</a>
+      <a name="Typ pamięci RAM">DDR4</a>
+      <a name="Pamięć RAM (zainstalowana)">16 GB</a>
+      <a name="Typ dysku twardego">SSD</a>
+      <a name="Pojemność dysku [GB]">256</a>
+      <a name="Chipset karty graficznej">Intel UHD Graphics</a>
+      <a name="Pamięć karty graficznej">współdzielona</a>
+      <a name="Rodzaj karty graficznej">Grafika zintegrowana</a>
+      <a name="Przekątna ekranu">14"</a>
+      <a name="Ekran dotykowy">Nie</a>
+      <a name="Rozdzielczość">1920 x 1080</a>
+      <a name="Powłoka matrycy">matowa</a>
+      <a name="Złącza">HDMI|minijack 3,5 mm (audio)|RJ-45|USB 3.1 typ A|USB 3.1 typ C</a>
+      <a name="Komunikacja">Bluetooth|LAN 10/100/1000 Mbps|Wi-Fi</a>
+      <a name="System operacyjny">Windows 11 Professional</a>
+      <a name="Układ klawiatury">PL (qwerty)</a>
+      <a name="Stan">Poleasingowy</a>
       <a name="Gwarancja">12</a>
       <a name="Dysk SSD">256 GB</a>
     </attrs>
